@@ -35,8 +35,7 @@ function App() {
     }
   }
   const sendToSheet = async (message: string) => {
-  const url = "https://script.google.com/macros/s/AKfycbwCfVpF_I2NkondIl9mM5zYSxycKX20WgRvyHZBYQHhBb3sX2qJmOIeJIxRsEC0gPrY/exec"
-    
+  const url = ""    
   const params = new URLSearchParams()
   params.append("message", message)
 
