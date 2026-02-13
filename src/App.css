@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+}
+
+.valentine-container {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffe4e6, #ffccd5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* CENTERED CARD */
+
+.center-card {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 30px rgba(255, 105, 180, 0.4);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* TITLES */
+
+.title {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.7rem;
+  color: #ff1493;
+  margin-bottom: 25px;
+}
+
+/* YES BUTTON */
+
+.yes-button {
+  background: linear-gradient(45deg, #ff69b4, #ff1493);
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  cursor: pointer;
+  margin: 10px;
+  box-shadow: 0 4px 20px rgba(255, 20, 147, 0.3);
+  transition: 0.3s;
+}
+
+.yes-button:hover {
+  transform: scale(1.15);
+}
+
+/* NO BUTTON */
+
+.no-button {
+  background: #fff;
+  color: #ff1493;
+  border: 2px solid #ff69b4;
+  padding: 12px 32px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+/* CAT GIF */
+
+.cat-gif {
+  width: 240px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+.cat-text {
+  font-size: 1.5rem;
+  color: #ff1493;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.cat-buttons {
+  margin-top: 15px;
+}
+
+/* FINAL RESULT */
+
+.final-text {
+  font-size: 1.8rem;
+  color: #ff1493;
+  margin-bottom: 20px;
+}
+
+.happy-text {
+  font-size: 2.4rem;
+  color: #ff1493;
+  margin-bottom: 15px;
+}
+
+/* ROSES EFFECT */
+
+.roses-blast {
+  font-size: 2rem;
+  margin: 15px auto;
+  animation: tingle 1s ease-in-out infinite alternate;
+}
+
+@keyframes tingle {
+  from { transform: translateY(0); }
+  to { transform: translateY(-8px); }
+}
+
+/* MESSAGE BOX */
+
+.message-box {
+  width: 100%;
+  height: 100px;
+  border: 2px solid #ff69b4;
+  border-radius: 12px;
+  margin-top: 15px;
+  padding: 10px;
+  font-size: 1rem;
+  resize: none;
+}
+
+.end-button {
+  margin-top: 12px;
+  background: #ff1493;
+  color: white;
+  border: none;
+  padding: 10px 26px;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: 0.3s;
+}
+
+.end-button:hover {
+  transform: scale(1.1);
+}
+
+.end-text {
+  font-size: 2rem;
+  color: #ff1493;
+  margin-bottom: 10px;
+}
+
+.sent-message {
+  font-size: 1.2rem;
+  color: #d6336c;
+  margin-top: 8px;
+}
